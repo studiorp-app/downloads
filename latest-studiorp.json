@@ -1,31 +1,31 @@
 {
-  "version": "0.3.0",
-  "notes": "StudioRP — Versão 0.3.0.",
-  "pub_date": "2026-10-23T13:07:24.833Z",
+  "version": "0.3.1",
+  "notes": "StudioRP — Versão 0.3.1.",
+  "pub_date": "2026-11-01T14:16:51.676Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckxvbW85U0ZFNkp1NUNkdmd3NzBDNnJ3OVhYMjJuc0l1RU9SSDlDTVdmNEZMc0NHM1Bza2Nmbnl0d0FRZCs1QW5xZmtkV0ZKVkdVa29UdDNhaGNKZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzU3OTkzCWZpbGU6U3R1ZGlvUlAuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCk5tK25HWnNHVENZbkhqMVQ0L1VCTXlGeU8yMHRuVGQ4MDA1T250M1VweS91RWJiK0FTWU9aRXEwcEpIbVlsdmpQOHB1RktHQlA2THR6UmZxUDJkZENRPT0K",
-      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.0/StudioRP_0.3.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckNkdFdoek91Yzd4NHRub3EyL0VFbmloaEV3ejFVNDAybW5IWGIyUC9sbFRLcURjUzc5ak8vdXVyVVFiVDlPSmR3aTZSS0gvNEhzMGxRclRzUC9xTUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTIxODczCWZpbGU6U3R1ZGlvUlAuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4xCjJSZ1FwaUhtNHU0MmFNK05kSWEyYXFwVHdqNXBSTDRnVWZxQjQ4eWh6YXN3NXJEN3R2UEJjUUtnUW5NNDZFQ3prZkpEcjBUaC9wRkxoTEtZSThGNUNRPT0K",
+      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.1/StudioRP_0.3.1_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckxvbW85U0ZFNkp1NUNkdmd3NzBDNnJ3OVhYMjJuc0l1RU9SSDlDTVdmNEZMc0NHM1Bza2Nmbnl0d0FRZCs1QW5xZmtkV0ZKVkdVa29UdDNhaGNKZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzU3OTkzCWZpbGU6U3R1ZGlvUlAuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCk5tK25HWnNHVENZbkhqMVQ0L1VCTXlGeU8yMHRuVGQ4MDA1T250M1VweS91RWJiK0FTWU9aRXEwcEpIbVlsdmpQOHB1RktHQlA2THR6UmZxUDJkZENRPT0K",
-      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.0/StudioRP_0.3.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckNkdFdoek91Yzd4NHRub3EyL0VFbmloaEV3ejFVNDAybW5IWGIyUC9sbFRLcURjUzc5ak8vdXVyVVFiVDlPSmR3aTZSS0gvNEhzMGxRclRzUC9xTUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTIxODczCWZpbGU6U3R1ZGlvUlAuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4xCjJSZ1FwaUhtNHU0MmFNK05kSWEyYXFwVHdqNXBSTDRnVWZxQjQ4eWh6YXN3NXJEN3R2UEJjUUtnUW5NNDZFQ3prZkpEcjBUaC9wRkxoTEtZSThGNUNRPT0K",
+      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.1/StudioRP_0.3.1_universal.app.tar.gz"
     },
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckxvbW85U0ZFNkp1NUNkdmd3NzBDNnJ3OVhYMjJuc0l1RU9SSDlDTVdmNEZMc0NHM1Bza2Nmbnl0d0FRZCs1QW5xZmtkV0ZKVkdVa29UdDNhaGNKZFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzU3OTkzCWZpbGU6U3R1ZGlvUlAuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCk5tK25HWnNHVENZbkhqMVQ0L1VCTXlGeU8yMHRuVGQ4MDA1T250M1VweS91RWJiK0FTWU9aRXEwcEpIbVlsdmpQOHB1RktHQlA2THR6UmZxUDJkZENRPT0K",
-      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.0/StudioRP_0.3.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckNkdFdoek91Yzd4NHRub3EyL0VFbmloaEV3ejFVNDAybW5IWGIyUC9sbFRLcURjUzc5ak8vdXVyVVFiVDlPSmR3aTZSS0gvNEhzMGxRclRzUC9xTUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTIxODczCWZpbGU6U3R1ZGlvUlAuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4xCjJSZ1FwaUhtNHU0MmFNK05kSWEyYXFwVHdqNXBSTDRnVWZxQjQ4eWh6YXN3NXJEN3R2UEJjUUtnUW5NNDZFQ3prZkpEcjBUaC9wRkxoTEtZSThGNUNRPT0K",
+      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.1/StudioRP_0.3.1_universal.app.tar.gz"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBck1xbDhtSzJ1VDZySk5GeFRtSm1wTmxMeTJqTWI4eGNQRGNIOGltVkgzd01LU0ZHMklNdnl5RkhUVnJodnM0Tm9lakR0Ym5MbDUxSVZ1Rk9jY3FXSndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzU4NDgzCWZpbGU6U3R1ZGlvUlBfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCkZzRUZPVjRkK3lCbUFkTkhrSm1mbDdNNlp5YldnM1Zsa1ZwR0pQK0tHUG1xd0o3ZGZXQS8wbTk5NlRuK1JrOElPdy85YjJZMmRiUndVVTMyUy9VRkNnPT0K",
-      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.0/StudioRP_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckhqOVZ5SmhYYWZ1UGh2czJ4YTJuakowZTR5UFdNb01zdVRFTEkvUzM3Smw4eGR2UE82RUpFWC9pV0dQODNrRnhUOEV1L0hrRlBNQmdhWDVoQlY0L2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTI0MDU0CWZpbGU6U3R1ZGlvUlBfMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xCkdsc2hpcFpIRzlJU0pCcTRQUmlWV0JxazFCUzRKTlZiaVY3YXZ3K0RRUDRzRDhMYWJGK0ZVQ01QbFF4Ukh5OW5MZ0RKaThmZHNPUFc0NGdqK01CUUNnPT0K",
+      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.1/StudioRP_0.3.1_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBck1xbDhtSzJ1VDZySk5GeFRtSm1wTmxMeTJqTWI4eGNQRGNIOGltVkgzd01LU0ZHMklNdnl5RkhUVnJodnM0Tm9lakR0Ym5MbDUxSVZ1Rk9jY3FXSndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzU4NDgzCWZpbGU6U3R1ZGlvUlBfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCkZzRUZPVjRkK3lCbUFkTkhrSm1mbDdNNlp5YldnM1Zsa1ZwR0pQK0tHUG1xd0o3ZGZXQS8wbTk5NlRuK1JrOElPdy85YjJZMmRiUndVVTMyUy9VRkNnPT0K",
-      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.0/StudioRP_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckhqOVZ5SmhYYWZ1UGh2czJ4YTJuakowZTR5UFdNb01zdVRFTEkvUzM3Smw4eGR2UE82RUpFWC9pV0dQODNrRnhUOEV1L0hrRlBNQmdhWDVoQlY0L2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTI0MDU0CWZpbGU6U3R1ZGlvUlBfMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xCkdsc2hpcFpIRzlJU0pCcTRQUmlWV0JxazFCUzRKTlZiaVY3YXZ3K0RRUDRzRDhMYWJGK0ZVQ01QbFF4Ukh5OW5MZ0RKaThmZHNPUFc0NGdqK01CUUNnPT0K",
+      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.1/StudioRP_0.3.1_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBcktTOXRpSTk0OE9TNldWVzJJc0N2eG44SE5lL2toNHlSa0tCWkVJV1RBaFJsZHVTbGwwWnA5b3R5VFkydjhLc3EvUlgySnFwV3kxdWdEZVU2SGkwelFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzU4NDgzCWZpbGU6U3R1ZGlvUlBfMC4zLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4wCjZlVWZzanQ3ai9QYmVEV1R2S0hzSUJJTG1ISkpIbXQ0MkNkSnV3U0RxMHIwcWkwUVVtdzlEYjJBNEJBd2Q1K1hoQzBHaHplUEVEVDVleG9XWUtwS0JRPT0K",
-      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.0/StudioRP_0.3.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNZSUNLSGpBckYvVnEySTBZbXJoZVRxVEo4VHZyMFpZby9QV1pzQWJMeWZDaTRidzdwMnZpeVlta0VNYlMyWVh2TGlYcndjRG80eW5ZR3FQTTZXR01PbEZJVGZvTGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTI0MDU0CWZpbGU6U3R1ZGlvUlBfMC4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4xCi9WcHZhQ3JTcXNiOURqc2RQUi9ZTkppNDFpRDk0eWNZTmFtazVqc29FMzJRMS85SG1LbEtXQzMrOTdPTlNMcFFySFMrdHhRR1MzTnZtYVhJMVJJRkRRPT0K",
+      "url": "https://github.com/studiorp-app/downloads/releases/download/v0.3.1/StudioRP_0.3.1_x64_en-US.msi"
     }
   }
 }
